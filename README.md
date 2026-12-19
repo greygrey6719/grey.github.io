@@ -1,8 +1,8 @@
 # 化学中的光 —— 把入侵杂草变成“吃掉”电磁波的材料
 
 > 《生活中的化学》课程汇报 · 第 1 组 · 沈乐涛等 10 人  
-> 在线放映（推荐 Chrome / Edge）：**https://greygrey6719.github.io/**  
-> 备用直达：https://greygrey6719.github.io/index.html
+> 在线放映（推荐 Chrome / Edge）：**https://greygrey6719.github.io/grey.github.io/**  
+> 备用直达：https://greygrey6719.github.io/grey.github.io/grey.github.io/index.html
 
 ## 怎么用
 
