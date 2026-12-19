@@ -1,0 +1,72 @@
+[
+  {
+    "key": "s_alterniflora",
+    "label": "互花米草",
+    "taxon": "Spartina alterniflora",
+    "license": "cc-by",
+    "attr": "(c) er-birds, some rights reserved (CC BY), uploaded by er-birds",
+    "obs_url": "",
+    "file": "s_alterniflora.jpg",
+    "bytes": 100923
+  },
+  {
+    "key": "e_crassipes",
+    "label": "水葫芦（凤眼莲）",
+    "taxon": "Eichhornia crassipes",
+    "license": "cc0",
+    "attr": "no rights reserved, uploaded by 葉子",
+    "obs_url": "",
+    "file": "e_crassipes.jpg",
+    "bytes": 68661
+  },
+  {
+    "key": "s_canadensis",
+    "label": "加拿大一枝黄花",
+    "taxon": "Solidago canadensis",
+    "license": "cc-by-nc",
+    "attr": "(c) jonastid, some rights reserved (CC BY-NC)",
+    "obs_url": "",
+    "file": "s_canadensis.jpg",
+    "bytes": 108775
+  },
+  {
+    "key": "a_donax",
+    "label": "芦竹",
+    "taxon": "Arundo donax",
+    "license": "cc-by-nc",
+    "attr": "(c) columbidaeperson, some rights reserved (CC BY-NC), uploaded by columbidaeperson",
+    "obs_url": "",
+    "file": "a_donax.jpg",
+    "bytes": 55024
+  },
+  {
+    "key": "luffa",
+    "label": "丝瓜（丝瓜络来源）",
+    "taxon": "Luffa aegyptiaca",
+    "license": "cc-by",
+    "attr": "(c) Alexis López Hernández, some rights reserved (CC BY), uploaded by Alexis López Hernández",
+    "obs_url": "",
+    "file": "luffa.jpg",
+    "bytes": 99688
+  },
+  {
+    "key": "typha",
+    "label": "香蒲",
+    "taxon": "Typha",
+    "license": "cc-by-nc",
+    "attr": "(c) Serge M. Appolonov, some rights reserved (CC BY-NC), uploaded by Serge M. Appolonov",
+    "obs_url": "",
+    "file": "typha.jpg",
+    "bytes": 156164
+  },
+  {
+    "key": "p_australis",
+    "label": "芦苇",
+    "taxon": "Phragmites australis",
+    "license": "cc-by-nc",
+    "attr": "(c) Luca Boscain, some rights reserved (CC BY-NC), uploaded by Luca Boscain",
+    "obs_url": "",
+    "file": "p_australis.jpg",
+    "bytes": 90430
+  }
+]

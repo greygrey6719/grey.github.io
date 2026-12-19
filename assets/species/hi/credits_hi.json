@@ -1,0 +1,59 @@
+{
+ "photos": [
+  {
+   "key": "case1_solidago",
+   "file": "case1_solidago.jpg",
+   "taxon": "Solidago canadensis",
+   "common": "加拿大一枝黄花",
+   "license": "cc-by-nc",
+   "attribution": "(c) jonastid, some rights reserved (CC BY-NC)",
+   "obs_url": "",
+   "width": 768,
+   "height": 1024
+  },
+  {
+   "key": "case2_typha",
+   "file": "case2_typha.jpg",
+   "taxon": "Typha",
+   "common": "香蒲",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Arthur Chapman, some rights reserved (CC BY-NC-SA)",
+   "obs_url": "",
+   "width": 683,
+   "height": 1024
+  },
+  {
+   "key": "case3_eichhornia",
+   "file": "case3_eichhornia.jpg",
+   "taxon": "Eichhornia crassipes",
+   "common": "水葫芦（凤眼莲）",
+   "license": "cc0",
+   "attribution": "no rights reserved, uploaded by 葉子",
+   "obs_url": "",
+   "width": 768,
+   "height": 1024
+  },
+  {
+   "key": "case4_phragmites",
+   "file": "case4_phragmites.jpg",
+   "taxon": "Phragmites australis",
+   "common": "芦苇",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luca Boscain, some rights reserved (CC BY-NC), uploaded by Luca Boscain",
+   "obs_url": "",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "key": "case5_luffa",
+   "file": "case5_luffa.jpg",
+   "taxon": "Luffa aegyptiaca",
+   "common": "丝瓜络",
+   "license": "cc-by",
+   "attribution": "(c) Alexis López Hernández, some rights reserved (CC BY), uploaded by Alexis López Hernández",
+   "obs_url": "",
+   "width": 1024,
+   "height": 768
+  }
+ ]
+}
